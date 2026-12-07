@@ -1,13 +1,14 @@
 <nav>
   <ul>
-    <li><a href="index.html"{% if page.fileSlug == "index" %} aria-current="page"{% endif %}>Home</a></li>
-    <li><a href="about.html"{% if page.fileSlug == "about" %} aria-current="page"{% endif %}>About</a></li>
-    <li><a href="projects.html"{% if page.fileSlug == "projects" %} aria-current="page"{% endif %}>Projects</a></li>
-    <li><a href="contact.html"{% if page.fileSlug == "contact" %} aria-current="page"{% endif %}>Contact</a></li>
-    <li><a href="resume.html"{ % if page.fileSlug == "resume" %} aria-current="page"{% endif %}>Resume and Skills</a></li>
-    <li><a href="experiments.html"{% if page.fileSlug == "experiments" %} aria-current="page"{% endif %}>Experiments</a></li>
-    <li><a href="form-no-js.html"{% if page.fileSlug == "form-no-js" %} aria-current="page"{% endif %}>Form</a></li>
-    <li><a href="form-with-js.html"{% if page.fileSlug == "form-with-js" %} aria-current="page"{% endif %}>Form JS</a></li>
-    <li><a href="api-practice.html"{% if page.fileSlug == "api-practice" %} aria-current="page"{% endif %}>API Practice</a></li>
+    <li><a href="/" {% if page.url=="/" %}aria-current="page" {% endif %}>Home</a></li>
+    <li><a href="/about/" {% if page.url=="/about/" %}aria-current="page" {% endif %}>About</a></li>
+    <li><a href="/projects/" {% if page.url=="/projects/" %}aria-current="page" {% endif %}>Projects</a></li>
+    <li><a href="/contact/" {% if page.url=="/contact/" %}aria-current="page" {% endif %}>Contact</a></li>
+    <li><a href="/resume/" {% if page.url=="/resume/" %}aria-current="page" {% endif %}>Resume and Skills</a></li>
+    <li><a href="/experiments/" {% if page.url=="/experiments/" %}aria-current="page" {% endif %}>Experiments</a></li>
+    <li><a href="/form-no-js/" {% if page.url=="/form-no-js/" %}aria-current="page" {% endif %}>Form</a></li>
+    <li><a href="/form-with-js/" {% if page.url=="/form-with-js/" %}aria-current="page" {% endif %}>Form JS</a></li>
+    <li><a href="/api-practice/" {% if page.url=="/api-practice/" %}aria-current="page" {% endif %}>API Practice</a>
+    </li>
   </ul>
 </nav>

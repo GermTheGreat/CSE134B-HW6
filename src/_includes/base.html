@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} | Jeremy</title>
+    <link rel="icon" href="/media/favicon-32x32.png" type="image/png">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/theme.js" defer></script>
+    {% if scripts %}
+        {% for script in scripts %}
+            <script src="{{ script }}" defer></script>
+        {% endfor %}
+    {% endif %}
+</head>
+
+<body>
+    <header class="site-header">
+        {% include "nav.html" %}
+        <div class="header-button-row">
+            <h1>{{ title }}</h1>
+            <button type="button" id="theme-toggle" hidden>Switch to dark</button>
+        </div>
+    </header>
+    {{ content }}
+    {% include "footer.html" %}
+</body>
+
+</html>

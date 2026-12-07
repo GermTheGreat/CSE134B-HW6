@@ -1,13 +1,11 @@
 module.exports = function (eleventyConfig) {
 
-  eleventyConfig.addPassthroughCopy("style.css");
-  eleventyConfig.addPassthroughCopy("theme.js");
-  eleventyConfig.addPassthroughCopy("media");
-  eleventyConfig.addPassthroughCopy("api-practice.js");
-  eleventyConfig.addPassthroughCopy("form.js");
+  eleventyConfig.addPassthroughCopy("src/style.css");
+  eleventyConfig.addPassthroughCopy("src/theme.js");
+  eleventyConfig.addPassthroughCopy("src/media");
+  eleventyConfig.addPassthroughCopy("src/api-practice.js");
+  eleventyConfig.addPassthroughCopy("src/form.js");
   
-
-  eleventyConfig.ignores.add("README.md");
   return {
     dir: {
       input: "src"

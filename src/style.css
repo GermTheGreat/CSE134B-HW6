@@ -313,3 +313,15 @@ dog-viewer img {
     max-height: 300px;
     height: auto;
 }
+
+.header-button-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header-button-row h1 {
+  margin: 0;
+}
