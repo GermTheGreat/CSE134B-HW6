@@ -2,7 +2,7 @@ const form = document.querySelector('form');
 const nameInput = document.querySelector('#name');
 const emailInput = document.querySelector('#email');
 const commentsInput = document.querySelector('#comments');
-const submitButton = document.querySelector('button[type="submit"]');
+const submitButton = document.querySelector('#contact-form button[type="submit"]');
 const commentsInfo = document.querySelector('#comments-info');
 const fields = [nameInput, emailInput, commentsInput];
 const errorArea = document.querySelector('#error-area');

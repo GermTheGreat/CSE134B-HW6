@@ -1,7 +1,7 @@
 ---
 layout: base.html
 title: Contact
-scripts:
+scripts: /form.js
 ---
 
 <main>
@@ -17,24 +17,40 @@ scripts:
             <button type="submit">Close</button>
         </form>
     </dialog>
-    <form action="mailto:jel139@ucsd.edu" method="post" enctype="text/plain">
+    <form id="contact-form" name="contact" method="post" data-netlify="true" netlify-honeypot="bot-field">
+        <div class="visually-hidden" aria-hidden="true">
+            <label for="bot-field">Website</label>
+            <input type="text" id="bot-field" name="bot-field" tabindex="-1" autocomplete="off" />
+        </div>
+        
         <fieldset>
-            <legend>Send me a message</legend>
+            <legend>Send a Message</legend>
 
             <div>
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
+                <label for="name">Name (required)</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Ex. John Doe" required
+                    minlength="1" maxlength="100" aria-describedby="name-hint">
+                <small id="name-hint">1 to 100 characters.</small>
             </div>
 
             <div>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+                <label for="email">Email (required)</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="Ex. ex@example.com"
+                    aria-describedby="email-hint" required>
+                <small id="email-hint">Please enter a valid email address.</small>
             </div>
 
             <div>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
+                <label for="comments">Comments (required)</label>
+                <textarea id="comments" name="comments" placeholder="Type comments to be sent" required minlength="10"
+                    maxlength="1000" aria-describedby="comments-hint comments-info"></textarea>
+                <small id="comments-hint">10 to 1,000 characters.</small>
+                <small id="comments-info" hidden></small>
             </div>
+
+            <div id="error-area" role="status" aria-label="Form errors"></div>
+
+            <input type="hidden" name="form-errors" value="[]">
 
             <button type="submit">Send</button>
         </fieldset>
