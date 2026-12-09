@@ -1,12 +1,13 @@
 <nav>
   <ul>
-    <li><a href="/" {% if page.url=="/" %}aria-current="page" {% endif %}>Home</a></li>
-    <li><a href="/about/" {% if page.url=="/about/" %}aria-current="page" {% endif %}>About</a></li>
-    <li><a href="/projects/" {% if page.url=="/projects/" %}aria-current="page" {% endif %}>Projects</a></li>
-    <li><a href="/contact/" {% if page.url=="/contact/" %}aria-current="page" {% endif %}>Contact</a></li>
+    <li><a href="/" {% if page.url=="/" %} aria-current="page" {% endif %}>Home</a></li>
+    <li><a href="/about/" {% if page.url=="/about/" %} aria-current="page" {% endif %}>About</a></li>
+    <li><a href="/projects/" {% if page.url=="/projects/" %} aria-current="page" {% elsif page.url contains "/projects/"
+        %} aria-current="true" {% endif %}>Projects</a></li>
+    <li><a href="/contact/" {% if page.url=="/contact/" %} aria-current="page" {% endif %}>Contact</a></li>
     <li><a href="/resume/" {% if page.url=="/resume/" %}aria-current="page" {% endif %}>Resume and Skills</a></li>
-    <li><a href="/experiments/" {% if page.url=="/experiments/" %}aria-current="page" {% endif %}>Experiments</a></li>
-    <li><a href="/api-practice/" {% if page.url=="/api-practice/" %}aria-current="page" {% endif %}>API Practice</a>
+    <li><a href="/experiments/" {% if page.url=="/experiments/" %} aria-current="page" {% endif %}>Experiments</a></li>
+    <li><a href="/api-practice/" {% if page.url=="/api-practice/" %} aria-current="page" {% endif %}>API Practice</a>
     </li>
   </ul>
 </nav>

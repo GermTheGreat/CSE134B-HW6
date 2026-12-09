@@ -1,0 +1,43 @@
+---
+layout: base.html
+scripts: []
+---
+<main>
+    {% if status == "in-progress" %}
+    {% assign status2 = "In-Progress" %}
+    {% elsif status == "complete" %}
+    {% assign status2 = "Complete" %}
+    {% else %}
+    {% assign status2 = status | capitalize %}
+    {% endif %}
+
+    {% if status %}
+    <h2>
+        <span class="status-badge" data-status="{{ status }}">{{ status2 }}</span>
+    </h2>
+    {% endif %}
+
+    {% if date %}
+    <p>Year: <b>{{ date | date: "%Y" }}</b></p>
+    {% endif %}
+
+    {% if progress %}
+    {% if progress != 100 %}
+    <p>
+        <label for="project-progress">Feature progress:</label>
+        <progress id="project-progress" value="{{ progress}}" max="100">{{ progress }} of 100</progress>
+    </p>
+    {% endif %}
+    {% endif %}
+
+    <p><i>{{ summary }}</i></p>
+
+    {% if repo %}
+    <p><a href="https://github.com/{{ repo }}">GitHub repository</a></p>
+    {% endif %}
+
+    {{ content }}
+
+    <a href="/projects/" class="projects-back-button">Back to Projects</a>
+
+</main>

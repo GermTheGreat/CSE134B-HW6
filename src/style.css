@@ -20,6 +20,7 @@ html {
     --focus-color: #258825;
     --user-valid-color: #258825;
     --user-invalid-color: #b00020;
+    --text-button-color: #ffffff;
     --border-radius: 10px;
     --font-family: 'Inter', sans-serif;
 }
@@ -333,3 +334,25 @@ dog-viewer img {
   height: 1px;
   overflow: hidden;
 }
+
+.projects-back-button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--primary-color);
+  color: var(--text-color, #ffffff);
+  text-decoration: none;
+  border-radius: 4px;
+  color: var(--text-button-color, #ffffff);
+}
+
+.projects-back-button:hover {
+  border: 2px solid var(--primary-color);
+  text-decoration: underline;
+  color: var(--text-button-color, #ffffff);
+}
+
+nav a[aria-current] {
+  font-weight: bold;
+}
+
+

@@ -1,0 +1,20 @@
+---
+layout: base.html
+title: Projects
+eleventyExcludeFromCollections: true
+scripts: []
+---
+
+<main>
+    <h2>Coding Projects</h2>
+    <p>A list of my coding projects, from newest to oldest.</p>
+
+        <ul>
+            {%- for project in collections.projects reversed-%}
+            <li>
+                <h3><a href="{{ project.url }}">{{ project.data.title }}</a></h3>
+                <p>{{ project.data.summary }}</p>
+            </li>
+            {%- endfor -%}
+        </ul>
+</main>
